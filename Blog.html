@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Platform</title>
+    <link rel="stylesheet" href="Blog .css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <h1>My Blog Platform</h1>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Blogs</a>
+            <a href="#">Login</a>
+            <a href="#">Register</a>
+        </nav>
+    </header>
+
+    <!-- Create Blog Section -->
+    <section class="create-post">
+        <h2>Create New Blog Post</h2>
+
+        <input type="text" id="title" placeholder="Enter Blog Title">
+
+        <textarea id="content"
+            placeholder="Write your blog content here...">
+        </textarea>
+
+        <button onclick="addPost()">Publish Post</button>
+    </section>
+
+    <!-- Blog Posts -->
+    <section>
+        <h2 class="blog-heading">Recent Blog Posts</h2>
+
+        <div id="blogContainer">
+
+            <!-- Sample Blog -->
+            <div class="post">
+                <h3>Welcome to My Blog</h3>
+
+                <p>
+                    This is a sample blog post.
+                    Users can create blogs and add comments.
+                </p>
+
+                <!-- Comments -->
+                <div class="comments">
+                    <h4>Comments</h4>
+
+                    <div class="comment-list"></div>
+
+                    <input type="text"
+                        class="comment-input"
+                        placeholder="Write a comment">
+
+                    <button onclick="addComment(this)">
+                        Add Comment
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="blog.js"></script>
+
+</body>
+</html>
